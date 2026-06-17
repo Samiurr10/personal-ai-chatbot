@@ -1,0 +1,86 @@
+.chat {
+  padding: 80px 0;
+  position: relative;
+  color: #fff;
+  text-align: center;
+}
+
+.chat .background-image-left {
+  top: 0;
+}
+
+.chat h2 {
+  font-size: 45px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.chat p {
+  color: #b8b8b8;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.chat form {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.chat-input {
+  width: 100%;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  margin-bottom: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  text-align: center;
+}
+
+.chat-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+}
+
+.chat-input:focus {
+  background: #fff;
+  color: #121212;
+  text-align: center;
+}
+
+.chat form button {
+  padding: 10px 30px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 25px;
+  border: none;
+  background-color: #fff;
+  color: #121212;
+}
+
+.chat form button:hover {
+  background-color: #121212;
+  color: #fff;
+}
+
+.chat-response {
+  font-size: 18px;
+  margin-top: 20px;
+  color: #fff;
+}
+
+@media (max-width: 767px) {
+  .chat h2 {
+    font-size: 32px;
+  }
+
+  .chat p {
+    font-size: 16px;
+    padding: 0 16px;
+  }
+
+  .chat form {
+    max-width: 92%;
+    padding: 0 16px;
+  }
+}

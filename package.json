@@ -1,0 +1,23 @@
+{
+  "name": "personal-ai-chatbot",
+  "version": "1.0.0",
+  "description": "RAG-powered personal portfolio chatbot for Samiur Rahman.",
+  "private": false,
+  "type": "commonjs",
+  "scripts": {
+    "test:api": "node api/test-chatbot.js",
+    "test:api:prod": "node api/test-chatbot.js https://www.samiur.dev"
+  },
+  "keywords": [
+    "portfolio",
+    "chatbot",
+    "rag",
+    "openai",
+    "vercel"
+  ],
+  "author": "Samiur Rahman",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
